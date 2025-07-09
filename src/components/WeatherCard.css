@@ -1,0 +1,15 @@
+.mainImg{
+    width: 150px;
+    height: 150px;
+}
+.mainWeather p{
+    font-size: 25px;
+
+}
+.mainWeather h2{
+    font-size: 35px;
+}
+.mainWeather{
+    margin-top: 20px;
+  
+}

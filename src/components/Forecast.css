@@ -1,0 +1,20 @@
+.forecastTimes div{
+    display: flex;
+    flex-direction: row;
+    border-bottom: 1px solid hsl(0, 0%, 0%);
+    align-items: center;
+    height: 30px;
+    margin-top: 20px;
+
+    
+
+}
+*{font-size: small;}
+img{
+    height: 25px;
+    width: 25px;
+}
+.forecastDates{
+    margin-top: 20px;
+}
+button{background-color: white;}
